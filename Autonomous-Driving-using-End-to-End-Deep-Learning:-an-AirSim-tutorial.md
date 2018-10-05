@@ -7,3 +7,48 @@ Aditya Sharma, Program Manager, Microsoft
 
 実際のモデルの短いサンプルは次のとおりです。
 ![](https://github.com/Microsoft/AutonomousDrivingCookbook/raw/master/AirSimE2EDeepLearning/car_driving.gif)
+
+# Structure of this tutorial このチュートリアルの構造
+このチュートリアルで紹介するコードは、CNTK、TensorFlow、Theanoの上で実行できる高度な深い学習Python APIであるKerasで書かれています。 ケラスでは、あなたが選んだ深い学習フレームワークで簡単に使用できるようになり、初心者にとって理想的な選択肢になり、最も一般的なフレームワークに付随する学習曲線がなくなります。
+
+このチュートリアルは、Pythonのノートブックの形であなたに提示されます。 Pythonのノートブックでは、指示と説明を読みやすく、同じファイルにコードを書き込んで実行することができ、ブラウザのウィンドウで快適に作業できます。 あなたは次のノートを順番に調べます：
+
+DataExplorationAndPreparation
+
+TrainModel
+
+TestModel
+
+以前にPythonノートブックで作業したことがない人は、ドキュメントをチェックアウトすることを強くお勧めします。
+
+# Prerequisites and setup
+
+## Background needed
+あなたは、ニューラルネットワークと深い学習の基礎に精通している必要があります。 LSTMや強化学習などの高度な概念を知っている必要はありませんが、畳み込みニューラルネットワークの仕組みを知っておく必要があります。 短い時間で強いバックグラウンドを得るための本当に良い出発点は、マイケル・ニールセンが書いたトピックについてのこの非常にお勧めの本です。 無料で、非常に短く、オンラインで入手できます。 1週間も経たないうちに堅実な基盤を提供することができます。
+
+また、Pythonにも慣れ親しむべきです。 少なくとも、Pythonで書かれたコードを読んで理解できるはずです。
+
+## Environment Setup
+AnacondaをPython 3.5以上でインストールしてください。
+CNTKをインストールするかTensorflowをインストールする
+h5pyをインストールする
+Kerasをインストールし、TensorFlow（デフォルト）またはCNTKで動作するようにKerasバックエンドを設定します。
+AzCopyをインストールします。 AzCopy実行ファイルの場所をシステムパスに追加してください。
+その他の依存関係をインストールします。 anaconda環境から、rootまたは管理者として "InstallPackages.py"を実行します。 これにより、以下のパッケージが環境にインストールされます。
+```
+jupyter
+matplotlib v. 2.1.2
+image
+keras_tqdm
+opencv
+msgpack-rpc-python
+pandas
+numpy
+scipy
+```
+
+## Simulator Package
+## Hardware
+## Dataset
+## A note from the curators
+
