@@ -8,7 +8,7 @@ Aditya Sharma, Program Manager, Microsoft
 実際のモデルの短いサンプルは次のとおりです。
 ![](https://github.com/Microsoft/AutonomousDrivingCookbook/raw/master/AirSimE2EDeepLearning/car_driving.gif)
 
-# Structure of this tutorial このチュートリアルの構造
+# Structure of this tutorial 
 このチュートリアルで紹介するコードは、CNTK、TensorFlow、Theanoの上で実行できる高度な深い学習Python APIであるKerasで書かれています。 ケラスでは、あなたが選んだ深い学習フレームワークで簡単に使用できるようになり、初心者にとって理想的な選択肢になり、最も一般的なフレームワークに付随する学習曲線がなくなります。
 
 このチュートリアルは、Pythonのノートブックの形であなたに提示されます。 Pythonのノートブックでは、指示と説明を読みやすく、同じファイルにコードを書き込んで実行することができ、ブラウザのウィンドウで快適に作業できます。 あなたは次のノートを順番に調べます：
