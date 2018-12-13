@@ -91,6 +91,7 @@ Step 0: Set up the cluster
 Step 1: Explore the algorithm
 Step 2: Launch the training job
 Step 3: Run the model
+
 　　ステップ0：クラスタを設定する
 　　ステップ1：アルゴリズムを探索する
 　　ステップ2：トレーニングジョブを開始する
@@ -101,6 +102,7 @@ Step 3: Run the model
 Step 1: Explore the algorithm
 Step 2A: Launch the local training job
 Step 3: Run the model
+
 　　ステップ1：アルゴリズムを探索する
 　　ステップ2A：ローカルトレーニングジョブを開始する
 　　ステップ3：モデルを実行する
