@@ -13,11 +13,11 @@ Aditya Sharma, Program Manager, Microsoft
 
 このチュートリアルは、Pythonのノートブックの形であなたに提示されます。 Pythonのノートブックでは、指示と説明を読みやすく、同じファイルにコードを書き込んで実行することができ、ブラウザのウィンドウで快適に作業できます。 あなたは次のノートを順番に調べます：
 
-DataExplorationAndPreparation
+[DataExplorationAndPreparation]()
 
-TrainModel
+[TrainModel]()
 
-TestModel
+[TestModel]()
 
 以前にPythonノートブックで作業したことがない人は、ドキュメントをチェックアウトすることを強くお勧めします。
 
@@ -29,12 +29,14 @@ TestModel
 また、Pythonにも慣れ親しむべきです。 少なくとも、Pythonで書かれたコードを読んで理解できるはずです。
 
 ## Environment Setup
-AnacondaをPython 3.5以上でインストールしてください。
-CNTKをインストールするかTensorflowをインストールする
-h5pyをインストールする
-Kerasをインストールし、TensorFlow（デフォルト）またはCNTKで動作するようにKerasバックエンドを設定します。
-AzCopyをインストールします。 AzCopy実行ファイルの場所をシステムパスに追加してください。
-その他の依存関係をインストールします。 anaconda環境から、rootまたは管理者として "InstallPackages.py"を実行します。 これにより、以下のパッケージが環境にインストールされます。
+* [Anaconda]()をPython 3.5以上でインストールしてください。  
+* [CNTK]()をインストールするか[Tensorflow]()をインストールする  
+* [h5py]()をインストールする  
+* [Keras]()をインストールし、TensorFlow(デフォルト）またはCNTKで動作するように[Kerasバックエンド}()を設定します。  
+* [AzCopy]()をインストールします。 AzCopy実行ファイルの場所をシステムパスに追加してください。  
+* その他の依存関係をインストールします。   
+anaconda環境から、rootまたは管理者として "InstallPackages.py"を実行します。    
+これにより、以下のパッケージが環境にインストールされます。  
 ```
 jupyter
 matplotlib v. 2.1.2
@@ -48,7 +50,33 @@ scipy
 ```
 
 ## Simulator Package
+* シミュレータパッケージ
+このクックブックのチュートリアルのためのAirSimシミュレーション環境のスタンドアロンビルドを作成する。  
+ここからビルドパッケージをダウンロードできます。　　
+ファイルサイズが大きいため、AzCopyの使用を検討してください。 　　
+パッケージをダウンロードした後、パッケージを解凍してPowerShellコマンドを実行します
+```
+.\AD_Cookbook_Start_AirSim.ps1 landscape
+```
+ランドスケープ環境でシミュレータを起動します。
+
 ## Hardware
+* ハードウェア
+このチュートリアルでは、コードを実行するためにGPUを使用することを強くお勧めします。  
+単なるCPUを使用してモデルをトレーニングすることは可能ですが、トレーニングを完了するのには非常に時間がかかります。  
+このチュートリアルは、Nvidia GTX970 GPUを使用して開発されました。  
+その結果、トレーニング時間は約45分に短縮されました。
+
+GPUを使用できない場合は、すべての依存関係とライブラリがインストールされている[AzureでDeep Learning VM](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-ads.dsvm-deep-learning)をスピンアップできます。
+（このVMを使用している場合は、提供されているpy35環境を使用してください）。
+
 ## Dataset
+* データセット
+モデルのデータセットはかなり大きいです。  
+ここからダウンロードできます。  
+最初のノートブックでは、ダウンロードしたデータにアクセスする方法についてのガイダンスを提供します。  
+最終的な圧縮されていないデータセットのサイズは約3.25GBです。  
+（実際の自走車を訓練するのに必要なペタバイトのデータに比べて何もありませんが、このチュートリアルでは十分であるはずです）。  
+
 ## A note from the curators
 
